@@ -369,6 +369,50 @@ module cti_package::cti_package {
 
         collection.next_cti_index = index + 1;
     }
+	
+	public fun access_bag_dof_cti(
+    collection: &mut CTICollection,
+    cti_index: u64,
+    clock: &Clock,
+    ctx: &mut TxContext
+): vector<u8> {
+    verify_index(collection, cti_index);
+
+    let consumer = tx_context::sender(ctx);
+    let timestamp = clock::timestamp_ms(clock);
+
+    let cti: &mut CTIObject =
+        object_bag::borrow_mut(
+            &mut collection.bag_dof_entries,
+            cti_index
+        );
+
+    let producer = cti.producer;
+    let content = copy_bytes(&cti.content);
+
+    record_request(
+        &mut cti.requests,
+        consumer,
+        timestamp
+    );
+
+    increase_reputation(
+        &mut collection.producers,
+        producer
+    );
+
+    update_ranking(
+        &mut collection.rankings,
+        cti_index,
+        producer,
+        get_reputation(
+            &collection.producers,
+            producer
+        )
+    );
+
+    content
+}
 
     public fun create_table_df_cti(
         collection: &mut CTICollection,
