@@ -5,7 +5,7 @@ PACKAGE_ID    = "0x38f5862015b7bb7923d929eaf81e1f83b8661ca8ea0403ddd0708e6486f79
 COLLECTION_ID = "0x43a54ab53d1eea05bae21989891c5ce5e6ab3634ce3df4b497299522339be091"
 CLOCK_ID      = "0x6"
 MODULE        = "cti_package"
-CONSUMER_ALIAS = "consumer"
+CONSUMER_ALIAS = "ronin-consumer"
 GAS_BUDGET    = "100000000"  # 0.1 SUI cap per tx
 CSV_PATH      = "../results/benchmark_results.csv"
 RAW_DIR       = "../results/raw"
@@ -73,3 +73,11 @@ def run(structure, n):
         w = csv.writer(f)
         if new_file:
             w.writerow(COLUMNS)
+        w.writerows(rows)
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser()
+    p.add_argument("--structure", choices=STRUCTURES, required=True)
+    p.add_argument("-n", type=int, default=10)
+    a = p.parse_args()
+    run(a.structure, a.n)
