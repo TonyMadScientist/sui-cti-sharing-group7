@@ -1,11 +1,1 @@
 structure,cti_index,request_count,transaction_number,transaction_digest,suiscan_link,computation_fee_mist,storage_fee_mist,storage_rebate_mist,total_fee_mist,total_fee_sui,status
-direct_df,0,10,1,AVxGLDdsyhyBq3CfNwPqZphiift4YfboYWoNPRH7f8uW,https://suiscan.xyz/testnet/tx/AVxGLDdsyhyBq3CfNwPqZphiift4YfboYWoNPRH7f8uW,1000000,12980800,10836516,3144284,0.003144284,success
-direct_df,0,10,2,CitVRJ2evpo3MnfiCbW7qc6eEvoKq3v1QR7s9o9BPe3q,https://suiscan.xyz/testnet/tx/CitVRJ2evpo3MnfiCbW7qc6eEvoKq3v1QR7s9o9BPe3q,1000000,8215600,8153985,1061615,0.001061615,success
-direct_df,0,10,3,7vUcRmqTUDJjWsvtsS3VohadjHZ6pewpQkdhxh2xPX2n,https://suiscan.xyz/testnet/tx/7vUcRmqTUDJjWsvtsS3VohadjHZ6pewpQkdhxh2xPX2n,1000000,8276400,8214778,1061622,0.001061622,success
-direct_df,0,10,4,4pvM53F5kroykvjs5wUYxk2DNX3mvwEnP73ww7gs2mGM,https://suiscan.xyz/testnet/tx/4pvM53F5kroykvjs5wUYxk2DNX3mvwEnP73ww7gs2mGM,1000000,8337200,8275572,1061628,0.001061628,success
-direct_df,0,10,5,8KQQhwxPy8dWmehnS3RpfRWv4eZRPHDUZz2ouEzKLzCg,https://suiscan.xyz/testnet/tx/8KQQhwxPy8dWmehnS3RpfRWv4eZRPHDUZz2ouEzKLzCg,1000000,8398000,8336366,1061634,0.001061634,success
-direct_df,0,10,6,GrnyMaDTviTkt3SzPPvJZrXHpnEm9GvT2PHLEFBZmovC,https://suiscan.xyz/testnet/tx/GrnyMaDTviTkt3SzPPvJZrXHpnEm9GvT2PHLEFBZmovC,1000000,8458800,8397160,1061640,0.00106164,success
-direct_df,0,10,7,6HzeaXFuMnzZvS46vGdUGnyL5KbUqnBjN1cvdpJGpKky,https://suiscan.xyz/testnet/tx/6HzeaXFuMnzZvS46vGdUGnyL5KbUqnBjN1cvdpJGpKky,1000000,8519600,8457954,1061646,0.001061646,success
-direct_df,0,10,8,F2Kh289iYXDR3JomV7eSKtmUpa5Qp1VrzSHFcF9cRUAP,https://suiscan.xyz/testnet/tx/F2Kh289iYXDR3JomV7eSKtmUpa5Qp1VrzSHFcF9cRUAP,1000000,8580400,8518748,1061652,0.001061652,success
-direct_df,0,10,9,EWu6Nn4MXKWKt3TERq63svmFme4HFr9stWdofxJhvJSa,https://suiscan.xyz/testnet/tx/EWu6Nn4MXKWKt3TERq63svmFme4HFr9stWdofxJhvJSa,1000000,8641200,8579542,1061658,0.001061658,success
-direct_df,0,10,10,53qCx92eeC8aiJJhKCEAzED1W2qoBY2s5YtvTY6CeAL1,https://suiscan.xyz/testnet/tx/53qCx92eeC8aiJJhKCEAzED1W2qoBY2s5YtvTY6CeAL1,1000000,8702000,8640336,1061664,0.001061664,success
