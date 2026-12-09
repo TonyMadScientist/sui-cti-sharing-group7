@@ -1,0 +1,11 @@
+structure,cti_index,request_count,transaction_number,transaction_digest,suiscan_link,computation_fee_mist,storage_fee_mist,storage_rebate_mist,total_fee_mist,total_fee_sui,status
+direct_dof,1,10,1,9HPEKg1PG6DCTAeVne9SH2wMSPAWiVE6VEhdjQ9a4916,https://suiscan.xyz/testnet/tx/9HPEKg1PG6DCTAeVne9SH2wMSPAWiVE6VEhdjQ9a4916,1000000,11742000,9597840,3144160,0.00314416,success
+direct_dof,1,10,2,FyU2MhT9ec3VNo9mcvJAZoTVXF9t3hs5MyTyUGEFrBzS,https://suiscan.xyz/testnet/tx/FyU2MhT9ec3VNo9mcvJAZoTVXF9t3hs5MyTyUGEFrBzS,1000000,8215600,8153985,1061615,0.001061615,success
+direct_dof,1,10,3,6V7CTrMAXh4MrqGX1dWxXRZ3iMVjN5d4CiP1wpX5yHAq,https://suiscan.xyz/testnet/tx/6V7CTrMAXh4MrqGX1dWxXRZ3iMVjN5d4CiP1wpX5yHAq,1000000,8276400,8214778,1061622,0.001061622,success
+direct_dof,1,10,4,6vMoic4R5ama3QB2hKtNfxxEKTuFxTD2ta4oe6s9aLsd,https://suiscan.xyz/testnet/tx/6vMoic4R5ama3QB2hKtNfxxEKTuFxTD2ta4oe6s9aLsd,1000000,8337200,8275572,1061628,0.001061628,success
+direct_dof,1,10,5,7VS3LkZVezzeSdX3vChkTFjsXCmrhViN5kj38gggA3Rb,https://suiscan.xyz/testnet/tx/7VS3LkZVezzeSdX3vChkTFjsXCmrhViN5kj38gggA3Rb,1000000,8398000,8336366,1061634,0.001061634,success
+direct_dof,1,10,6,2RNGifRJkBiVjAK4j455vW3qWZR8EyCNNn1PANN7XCZk,https://suiscan.xyz/testnet/tx/2RNGifRJkBiVjAK4j455vW3qWZR8EyCNNn1PANN7XCZk,1000000,8458800,8397160,1061640,0.00106164,success
+direct_dof,1,10,7,4eXXYYZKQhiBnaXibSx32DYQJUL4JW6abBGdQEShL7eY,https://suiscan.xyz/testnet/tx/4eXXYYZKQhiBnaXibSx32DYQJUL4JW6abBGdQEShL7eY,1000000,8519600,8457954,1061646,0.001061646,success
+direct_dof,1,10,8,H7dQM8AC9Pejghy17WsqZ939RogKZREhTkkrFKz64mg7,https://suiscan.xyz/testnet/tx/H7dQM8AC9Pejghy17WsqZ939RogKZREhTkkrFKz64mg7,1000000,8580400,8518748,1061652,0.001061652,success
+direct_dof,1,10,9,BnTMfmoyJSvzmT6Z5K9iLr4BySxkFuysKHQsZVTpuZfC,https://suiscan.xyz/testnet/tx/BnTMfmoyJSvzmT6Z5K9iLr4BySxkFuysKHQsZVTpuZfC,1000000,8641200,8579542,1061658,0.001061658,success
+direct_dof,1,10,10,2VY6N9hHhDiTcpGa8jV8svUjmpzyeUkp2Yy3R721KEJj,https://suiscan.xyz/testnet/tx/2VY6N9hHhDiTcpGa8jV8svUjmpzyeUkp2Yy3R721KEJj,1000000,8702000,8640336,1061664,0.001061664,success

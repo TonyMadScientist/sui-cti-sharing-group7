@@ -1,0 +1,11 @@
+structure,cti_index,request_count,transaction_number,transaction_digest,suiscan_link,computation_fee_mist,storage_fee_mist,storage_rebate_mist,total_fee_mist,total_fee_sui,status
+bag_dof,3,10,1,8BZatgFfrNDMkN719w5oJQJRdaNj1Lg4w2JsYKE9G2gA,https://suiscan.xyz/testnet/tx/8BZatgFfrNDMkN719w5oJQJRdaNj1Lg4w2JsYKE9G2gA,1000000,12502000,10357764,3144236,0.003144236,success
+bag_dof,3,10,2,EZJ8u5rVV99CwfPhsxjUqXHSPqPbVZNbKK4xW9aLUR1r,https://suiscan.xyz/testnet/tx/EZJ8u5rVV99CwfPhsxjUqXHSPqPbVZNbKK4xW9aLUR1r,1000000,8215600,8153985,1061615,0.001061615,success
+bag_dof,3,10,3,33B7XAYZRtY75JNaCxtKcnJfxA3uCGmEYFhZHKDQ6ZqV,https://suiscan.xyz/testnet/tx/33B7XAYZRtY75JNaCxtKcnJfxA3uCGmEYFhZHKDQ6ZqV,1000000,8276400,8214778,1061622,0.001061622,success
+bag_dof,3,10,4,EASqBoZ38UanDg1yUB4588gZqfFahwXRezKUYFjH6JUx,https://suiscan.xyz/testnet/tx/EASqBoZ38UanDg1yUB4588gZqfFahwXRezKUYFjH6JUx,1000000,8337200,8275572,1061628,0.001061628,success
+bag_dof,3,10,5,2doR2Tnafo2k7UuKyqVznbEj2H5e1McAjSRXoGcFbzwX,https://suiscan.xyz/testnet/tx/2doR2Tnafo2k7UuKyqVznbEj2H5e1McAjSRXoGcFbzwX,1000000,8398000,8336366,1061634,0.001061634,success
+bag_dof,3,10,6,EAKVBxNLyGNfqw6UeL4YJpQTVXah6rhQbXmLUzrdCPdZ,https://suiscan.xyz/testnet/tx/EAKVBxNLyGNfqw6UeL4YJpQTVXah6rhQbXmLUzrdCPdZ,1000000,8458800,8397160,1061640,0.00106164,success
+bag_dof,3,10,7,EgwNJUpmQ9PXGm1aebct6fvZrvwgnobDgkVNB5GTvx1q,https://suiscan.xyz/testnet/tx/EgwNJUpmQ9PXGm1aebct6fvZrvwgnobDgkVNB5GTvx1q,1000000,8519600,8457954,1061646,0.001061646,success
+bag_dof,3,10,8,ERsozuELWWDbxfGjv8d8vkPy6s3nd2QjTgy44VBs5pZR,https://suiscan.xyz/testnet/tx/ERsozuELWWDbxfGjv8d8vkPy6s3nd2QjTgy44VBs5pZR,1000000,8580400,8518748,1061652,0.001061652,success
+bag_dof,3,10,9,jEgppGsv3eqXmFd5UhkSvxxi8P95tVog2TyZmWNAwws,https://suiscan.xyz/testnet/tx/jEgppGsv3eqXmFd5UhkSvxxi8P95tVog2TyZmWNAwws,1000000,8641200,8579542,1061658,0.001061658,success
+bag_dof,3,10,10,H9NwsnGub1w9WK7sZqi4GKMRwXhewBwfZNyraX9iNSFm,https://suiscan.xyz/testnet/tx/H9NwsnGub1w9WK7sZqi4GKMRwXhewBwfZNyraX9iNSFm,1000000,8702000,8640336,1061664,0.001061664,success

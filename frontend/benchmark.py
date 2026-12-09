@@ -1,7 +1,7 @@
 import argparse, csv, json, subprocess, os
 
 # ---------- CONFIG ----------
-PACKAGE_ID    = "0x38f5862015b7bb7923d929eaf81e1f83b8661ca8ea0403ddd0708e6486f79e88"
+PACKAGE_ID    = "0xafc6def164954c079e3ed2794fa4817b1f4d5123ee70c6832577619632e0e615"
 COLLECTION_ID = "0x43a54ab53d1eea05bae21989891c5ce5e6ab3634ce3df4b497299522339be091"
 CLOCK_ID      = "0x6"
 MODULE        = "cti_package"
