@@ -1,5 +1,5 @@
 {
-  "digest": "CsptKRzgVrXVvwcjdxPPtqda57eAZAWwfUtcbxA6rgzU",
+  "digest": "2EPvZGbRro3VzGvEDhDRRCpoUNSpueDjsWSLb5H5AoL3",
   "transaction": {
     "data": {
       "messageVersion": "v1",
@@ -38,7 +38,7 @@
         "transactions": [
           {
             "MoveCall": {
-              "package": "0x38f5862015b7bb7923d929eaf81e1f83b8661ca8ea0403ddd0708e6486f79e88",
+              "package": "0xafc6def164954c079e3ed2794fa4817b1f4d5123ee70c6832577619632e0e615",
               "module": "cti_package",
               "function": "access_direct_dof_cti",
               "arguments": [
@@ -65,7 +65,7 @@
       }
     },
     "txSignatures": [
-      "AP7llLummaWZuPymEu8mMkpL0JFd9RX91YR0eWoqi7ZceGwyuNYkLu8TxFh7aUAwNxbz19UCLN+01/5AEbx2GgweAt3uRF/rbH9O7ZVEj0z4vwXBFfzucnZui584dl7sbQ=="
+      "AEqvhlUStMyNBHOO/wRKPIkzmlsckxbVeDq2wd0cw1+JegKyFpcTbLQQGw5gvGqJIyfw8jMAQIareOfyLDANOAQeAt3uRF/rbH9O7ZVEj0z4vwXBFfzucnZui584dl7sbQ=="
     ]
   },
   "effects": {
@@ -76,33 +76,33 @@
     "executedEpoch": "1308",
     "gasUsed": {
       "computationCost": "1000000",
-      "storageCost": "37893600",
-      "storageRebate": "37829017",
-      "nonRefundableStorageFee": "3783"
+      "storageCost": "164722400",
+      "storageRebate": "164645134",
+      "nonRefundableStorageFee": "16466"
     },
     "modifiedAtVersions": [
       {
         "objectId": "0x43a54ab53d1eea05bae21989891c5ce5e6ab3634ce3df4b497299522339be091",
-        "sequenceNumber": "1121491410"
+        "sequenceNumber": "1121967693"
       },
       {
         "objectId": "0x5c70db278bc428df64bdfe272609fb229a1951f860e24db4f0591f3c9137c163",
-        "sequenceNumber": "1121491410"
+        "sequenceNumber": "1121967693"
       }
     ],
     "sharedObjects": [
       {
         "objectId": "0x43a54ab53d1eea05bae21989891c5ce5e6ab3634ce3df4b497299522339be091",
-        "version": 1121491410,
-        "digest": "5nQ31XMykoCQv6KtyoFDnWx9DnKfACZ5NeFdsGyeCBkp"
+        "version": 1121967693,
+        "digest": "Z15n7tH2RvpVoNheYYeMZeGFUKb27HGRMazxa7GJ6ZA"
       },
       {
         "objectId": "0x0000000000000000000000000000000000000000000000000000000000000006",
-        "version": 1121491435,
-        "digest": "CFXTwi3mt3sPino8PVrYUjqHPGem9cUX9XvvhVoqwU4a"
+        "version": 1121967719,
+        "digest": "4HaG97hkcHn13YMqaUxXU8HSFPvEzgrSfXuycjxRRuYL"
       }
     ],
-    "transactionDigest": "CsptKRzgVrXVvwcjdxPPtqda57eAZAWwfUtcbxA6rgzU",
+    "transactionDigest": "2EPvZGbRro3VzGvEDhDRRCpoUNSpueDjsWSLb5H5AoL3",
     "mutated": [
       {
         "owner": {
@@ -112,8 +112,8 @@
         },
         "reference": {
           "objectId": "0x43a54ab53d1eea05bae21989891c5ce5e6ab3634ce3df4b497299522339be091",
-          "version": 1121491436,
-          "digest": "yHskAMr1Yt7jT9fE2KfjBRj3P66Mn9XesnjQwC7hd1P"
+          "version": 1121967720,
+          "digest": "3Ki6bCeuvsEy4Pc8KVGZoV95RpNM24JPMSerKKTovwtr"
         }
       },
       {
@@ -122,8 +122,8 @@
         },
         "reference": {
           "objectId": "0x5c70db278bc428df64bdfe272609fb229a1951f860e24db4f0591f3c9137c163",
-          "version": 1121491436,
-          "digest": "E3CkF4i615ZkqGNvn3xLQf9aXsSoZMhdBMPL31UZw6Wz"
+          "version": 1121967720,
+          "digest": "D9oJkSW8t1fDUZMGjH9Wt4GnPxAEe9HjB7DhPeCSJzyx"
         }
       }
     ],
@@ -134,7 +134,7 @@
         "ty": "0x2::balance::Balance<0x2::sui::SUI>",
         "operation": "split",
         "value": {
-          "integer": 1064583
+          "integer": 1077266
         }
       }
     ],
@@ -160,9 +160,9 @@
       },
       "objectType": "0x38f5862015b7bb7923d929eaf81e1f83b8661ca8ea0403ddd0708e6486f79e88::cti_package::CTICollection",
       "objectId": "0x43a54ab53d1eea05bae21989891c5ce5e6ab3634ce3df4b497299522339be091",
-      "version": "1121491436",
-      "previousVersion": "1121491410",
-      "digest": "yHskAMr1Yt7jT9fE2KfjBRj3P66Mn9XesnjQwC7hd1P"
+      "version": "1121967720",
+      "previousVersion": "1121967693",
+      "digest": "3Ki6bCeuvsEy4Pc8KVGZoV95RpNM24JPMSerKKTovwtr"
     },
     {
       "type": "mutated",
@@ -172,9 +172,9 @@
       },
       "objectType": "0x2::dynamic_field::Field<address, 0x38f5862015b7bb7923d929eaf81e1f83b8661ca8ea0403ddd0708e6486f79e88::cti_package::RequestLog>",
       "objectId": "0x5c70db278bc428df64bdfe272609fb229a1951f860e24db4f0591f3c9137c163",
-      "version": "1121491436",
-      "previousVersion": "1121491410",
-      "digest": "E3CkF4i615ZkqGNvn3xLQf9aXsSoZMhdBMPL31UZw6Wz"
+      "version": "1121967720",
+      "previousVersion": "1121967693",
+      "digest": "D9oJkSW8t1fDUZMGjH9Wt4GnPxAEe9HjB7DhPeCSJzyx"
     }
   ],
   "balanceChanges": [
@@ -183,9 +183,9 @@
         "AddressOwner": "0x523049357f3a950c08503d83912bd13aef1f042258ff03b008d4d9635952aa56"
       },
       "coinType": "0x2::sui::SUI",
-      "amount": "-1064583"
+      "amount": "-1077266"
     }
   ],
-  "timestampMs": "1796793365688",
-  "checkpoint": "415814646"
+  "timestampMs": "1796825069980",
+  "checkpoint": "415945638"
 }
