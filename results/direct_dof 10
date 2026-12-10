@@ -1,0 +1,11 @@
+structure,cti_index,request_count,transaction_number,transaction_digest,suiscan_link,computation_fee_mist,storage_fee_mist,storage_rebate_mist,total_fee_mist,total_fee_sui,status
+direct_dof,1,10,1,3bwSAgv2yPqAEP5CguieQd6gBy452FYhDAwy9d3JPJXV,https://suiscan.xyz/testnet/tx/3bwSAgv2yPqAEP5CguieQd6gBy452FYhDAwy9d3JPJXV,1000000,134991200,134916907,1074293,0.001074293,success
+direct_dof,1,10,2,3WKgmd3mEZL2isUWHg6hZLcj1cmVpUcUivgpXusxjdcK,https://suiscan.xyz/testnet/tx/3WKgmd3mEZL2isUWHg6hZLcj1cmVpUcUivgpXusxjdcK,1000000,135052000,134977701,1074299,0.001074299,success
+direct_dof,1,10,3,EsfzkvuayK4Evbj68zFMT6ksHRLbEgGKxmc5oX5eyHbM,https://suiscan.xyz/testnet/tx/EsfzkvuayK4Evbj68zFMT6ksHRLbEgGKxmc5oX5eyHbM,1000000,135112800,135038495,1074305,0.001074305,success
+direct_dof,1,10,4,HyuwEPQWoPKve9gPf6GK2QdCCSgHmbH7Dyy9WQZZvpfU,https://suiscan.xyz/testnet/tx/HyuwEPQWoPKve9gPf6GK2QdCCSgHmbH7Dyy9WQZZvpfU,1000000,135173600,135099289,1074311,0.001074311,success
+direct_dof,1,10,5,7EtjG587ZnHaxzP9XsH11DmMebstTvfbLUNeG7shHznU,https://suiscan.xyz/testnet/tx/7EtjG587ZnHaxzP9XsH11DmMebstTvfbLUNeG7shHznU,1000000,135234400,135160083,1074317,0.001074317,success
+direct_dof,1,10,6,6CZTFN49BgpR46kRUmoKqdhWZBDxRFsAMwgrA5bsjysA,https://suiscan.xyz/testnet/tx/6CZTFN49BgpR46kRUmoKqdhWZBDxRFsAMwgrA5bsjysA,1000000,135295200,135220877,1074323,0.001074323,success
+direct_dof,1,10,7,85Ub8e6H2J934qDzdcT7NPn4H9JND8eLdzRncQf6mW5g,https://suiscan.xyz/testnet/tx/85Ub8e6H2J934qDzdcT7NPn4H9JND8eLdzRncQf6mW5g,1000000,135356000,135281670,1074330,0.00107433,success
+direct_dof,1,10,8,DbjiMzUWCndN88oUrdnmKM92pcfs6iKgjezJv9WcM8vp,https://suiscan.xyz/testnet/tx/DbjiMzUWCndN88oUrdnmKM92pcfs6iKgjezJv9WcM8vp,1000000,135416800,135342464,1074336,0.001074336,success
+direct_dof,1,10,9,286eHhju8uFzSeVcnzs2wjovD32oWB7HPu2k5jf8cUd9,https://suiscan.xyz/testnet/tx/286eHhju8uFzSeVcnzs2wjovD32oWB7HPu2k5jf8cUd9,1000000,135477600,135403258,1074342,0.001074342,success
+direct_dof,1,10,10,FGY8MtV8H9Y4Y416NG3v4R7bBb1GrEWZm98ABVUKZEXF,https://suiscan.xyz/testnet/tx/FGY8MtV8H9Y4Y416NG3v4R7bBb1GrEWZm98ABVUKZEXF,1000000,135538400,135464052,1074348,0.001074348,success

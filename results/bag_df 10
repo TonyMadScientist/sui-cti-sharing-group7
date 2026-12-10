@@ -1,0 +1,11 @@
+structure,cti_index,request_count,transaction_number,transaction_digest,suiscan_link,computation_fee_mist,storage_fee_mist,storage_rebate_mist,total_fee_mist,total_fee_sui,status
+bag_df,2,10,1,GfbRXr2XEo8s74X1gjCwTHP7eJM6eSJWV7mHULSXUbbT,https://suiscan.xyz/testnet/tx/GfbRXr2XEo8s74X1gjCwTHP7eJM6eSJWV7mHULSXUbbT,1000000,105989600,105918207,1071393,0.001071393,success
+bag_df,2,10,2,qqmzqhkS6PNyu5rjzTpWqFHn9RcQ3ih2CfmQFgHsXxw,https://suiscan.xyz/testnet/tx/qqmzqhkS6PNyu5rjzTpWqFHn9RcQ3ih2CfmQFgHsXxw,1000000,106050400,105979001,1071399,0.001071399,success
+bag_df,2,10,3,9TA4PeigCWvEyFpXhKtq5E84KbwHxM489TgVDsfdkkcM,https://suiscan.xyz/testnet/tx/9TA4PeigCWvEyFpXhKtq5E84KbwHxM489TgVDsfdkkcM,1000000,106111200,106039795,1071405,0.001071405,success
+bag_df,2,10,4,4RZ4wrMhoGpQdPcCTtg7GWuuaMH4xzqn9SNDAuhscqK6,https://suiscan.xyz/testnet/tx/4RZ4wrMhoGpQdPcCTtg7GWuuaMH4xzqn9SNDAuhscqK6,1000000,106172000,106100589,1071411,0.001071411,success
+bag_df,2,10,5,GKDdh1cGiQgzFjTpqPwoowNnfSGGw72SBtAaEGiwvJCK,https://suiscan.xyz/testnet/tx/GKDdh1cGiQgzFjTpqPwoowNnfSGGw72SBtAaEGiwvJCK,1000000,106232800,106161383,1071417,0.001071417,success
+bag_df,2,10,6,44dkpxwLssuMfJKzH6NRbeXapuThoPt7CLLLcT6bKw8U,https://suiscan.xyz/testnet/tx/44dkpxwLssuMfJKzH6NRbeXapuThoPt7CLLLcT6bKw8U,1000000,106293600,106222177,1071423,0.001071423,success
+bag_df,2,10,7,9aQzvXEGKEpY5fda587USAurzRZzjZkJa82BQ8MVwvRE,https://suiscan.xyz/testnet/tx/9aQzvXEGKEpY5fda587USAurzRZzjZkJa82BQ8MVwvRE,1000000,106354400,106282971,1071429,0.001071429,success
+bag_df,2,10,8,ENgyMi5NkFebQkDwdv9zj8aCvvW9yXy8j8ziAxf5wTpZ,https://suiscan.xyz/testnet/tx/ENgyMi5NkFebQkDwdv9zj8aCvvW9yXy8j8ziAxf5wTpZ,1000000,106415200,106343765,1071435,0.001071435,success
+bag_df,2,10,9,3D1zdC4vpasdGTccTtJG4yuHgnzpLFmrpEDigCz2FnU7,https://suiscan.xyz/testnet/tx/3D1zdC4vpasdGTccTtJG4yuHgnzpLFmrpEDigCz2FnU7,1000000,106476000,106404558,1071442,0.001071442,success
+bag_df,2,10,10,Bkq7WX6BudxQJk3pCgt6ypTTXY9Ku34yBVDWRT1qCGJJ,https://suiscan.xyz/testnet/tx/Bkq7WX6BudxQJk3pCgt6ypTTXY9Ku34yBVDWRT1qCGJJ,1000000,106536800,106465352,1071448,0.001071448,success

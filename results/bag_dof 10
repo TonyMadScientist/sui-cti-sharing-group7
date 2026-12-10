@@ -1,0 +1,11 @@
+structure,cti_index,request_count,transaction_number,transaction_digest,suiscan_link,computation_fee_mist,storage_fee_mist,storage_rebate_mist,total_fee_mist,total_fee_sui,status
+bag_dof,3,10,1,GCuzyZFFhCzHeFSXuYrHqNzPqUBwgSn8mcgxibnxKQmf,https://suiscan.xyz/testnet/tx/GCuzyZFFhCzHeFSXuYrHqNzPqUBwgSn8mcgxibnxKQmf,1000000,14842800,14780522,1062278,0.001062278,success
+bag_dof,3,10,2,BXfAoPWHATaaqF9uHMeQzhZquD8rLcKx3kDYCaghjroT,https://suiscan.xyz/testnet/tx/BXfAoPWHATaaqF9uHMeQzhZquD8rLcKx3kDYCaghjroT,1000000,14903600,14841316,1062284,0.001062284,success
+bag_dof,3,10,3,7Vtpw1ijm87eyYv3e3f9Bu8mMCDNPJBdZbXfTTVe1TA6,https://suiscan.xyz/testnet/tx/7Vtpw1ijm87eyYv3e3f9Bu8mMCDNPJBdZbXfTTVe1TA6,1000000,14964400,14902110,1062290,0.00106229,success
+bag_dof,3,10,4,GdMwwVgY6UPACttovhvtTVprLqwhaXAtjMAcdzeq2kEp,https://suiscan.xyz/testnet/tx/GdMwwVgY6UPACttovhvtTVprLqwhaXAtjMAcdzeq2kEp,1000000,15025200,14962904,1062296,0.001062296,success
+bag_dof,3,10,5,BhwwA7Ck6EHrXyU3fhaxA5v9G8brx6XUPxq7Dw5fe6X3,https://suiscan.xyz/testnet/tx/BhwwA7Ck6EHrXyU3fhaxA5v9G8brx6XUPxq7Dw5fe6X3,1000000,15086000,15023697,1062303,0.001062303,success
+bag_dof,3,10,6,7ARJaHYBCEtJrpmR3vhcP2mzfcwbb5fhQfBqT2R4guUG,https://suiscan.xyz/testnet/tx/7ARJaHYBCEtJrpmR3vhcP2mzfcwbb5fhQfBqT2R4guUG,1000000,15146800,15084491,1062309,0.001062309,success
+bag_dof,3,10,7,4nM8uaXBGLH1SXsnKvawjW8TPocL4MGZxA2Ty3AoRSC1,https://suiscan.xyz/testnet/tx/4nM8uaXBGLH1SXsnKvawjW8TPocL4MGZxA2Ty3AoRSC1,1000000,15207600,15145285,1062315,0.001062315,success
+bag_dof,3,10,8,CJcstYUn1kki4zujribR24tvnARDhUyd3VjKmtSDaT63,https://suiscan.xyz/testnet/tx/CJcstYUn1kki4zujribR24tvnARDhUyd3VjKmtSDaT63,1000000,15268400,15206079,1062321,0.001062321,success
+bag_dof,3,10,9,DnZZwJwaGsystwgowkozA3P857e5NbNg5Zmf5mknYNk7,https://suiscan.xyz/testnet/tx/DnZZwJwaGsystwgowkozA3P857e5NbNg5Zmf5mknYNk7,1000000,15329200,15266873,1062327,0.001062327,success
+bag_dof,3,10,10,B7RYKuKKsiAygMGr2cFdxi3NzJPq6TaFJtraXMqqfBA5,https://suiscan.xyz/testnet/tx/B7RYKuKKsiAygMGr2cFdxi3NzJPq6TaFJtraXMqqfBA5,1000000,15390000,15327667,1062333,0.001062333,success

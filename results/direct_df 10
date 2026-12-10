@@ -1,0 +1,11 @@
+structure,cti_index,request_count,transaction_number,transaction_digest,suiscan_link,computation_fee_mist,storage_fee_mist,storage_rebate_mist,total_fee_mist,total_fee_sui,status
+direct_df,0,10,1,HaECjJvGGfG6CoWZA7SjXNdvumE8mMa9WmE3sGB35PUB,https://suiscan.xyz/testnet/tx/HaECjJvGGfG6CoWZA7SjXNdvumE8mMa9WmE3sGB35PUB,1000000,107327200,107255673,1071527,0.001071527,success
+direct_df,0,10,2,FAvh6Sxviw6hjRvLhZBPen4xN1kgQVDpooeeSBnBJomG,https://suiscan.xyz/testnet/tx/FAvh6Sxviw6hjRvLhZBPen4xN1kgQVDpooeeSBnBJomG,1000000,107388000,107316467,1071533,0.001071533,success
+direct_df,0,10,3,HmASR9UemK9sarB7Gnt4e5YmbseVB3Gjbm1bz2uLwUXW,https://suiscan.xyz/testnet/tx/HmASR9UemK9sarB7Gnt4e5YmbseVB3Gjbm1bz2uLwUXW,1000000,107448800,107377261,1071539,0.001071539,success
+direct_df,0,10,4,EN3LojDXkHJtu4m24wiZJMGSYfTJYg8MtAwodY3D27n4,https://suiscan.xyz/testnet/tx/EN3LojDXkHJtu4m24wiZJMGSYfTJYg8MtAwodY3D27n4,1000000,107509600,107438055,1071545,0.001071545,success
+direct_df,0,10,5,Cv7JsKV49oXF9Xze5uCBCGszcyTBgEzgtUdFaZ6MxV4D,https://suiscan.xyz/testnet/tx/Cv7JsKV49oXF9Xze5uCBCGszcyTBgEzgtUdFaZ6MxV4D,1000000,107570400,107498849,1071551,0.001071551,success
+direct_df,0,10,6,HK56cVndjX4SVqKLo1uFHPFrKdbhyf1oBG9181KX971u,https://suiscan.xyz/testnet/tx/HK56cVndjX4SVqKLo1uFHPFrKdbhyf1oBG9181KX971u,1000000,107631200,107559643,1071557,0.001071557,success
+direct_df,0,10,7,NoDDGWWWqFXWgVVodPkb9WqtqLb6bfuWdEg6QHw1ki4,https://suiscan.xyz/testnet/tx/NoDDGWWWqFXWgVVodPkb9WqtqLb6bfuWdEg6QHw1ki4,1000000,107692000,107620437,1071563,0.001071563,success
+direct_df,0,10,8,Aqiy6Js3D8SUBRsTZ4J2UMpU91XWwEfS4QavqSbJFrkT,https://suiscan.xyz/testnet/tx/Aqiy6Js3D8SUBRsTZ4J2UMpU91XWwEfS4QavqSbJFrkT,1000000,107752800,107681231,1071569,0.001071569,success
+direct_df,0,10,9,78qEq4fmMRXyxBuV96TivcSePNMA3gCsXQAGa4FrBT4D,https://suiscan.xyz/testnet/tx/78qEq4fmMRXyxBuV96TivcSePNMA3gCsXQAGa4FrBT4D,1000000,107813600,107742025,1071575,0.001071575,success
+direct_df,0,10,10,FeK1GzCvdnWyGzGkk2MmcyxjrEJBcGG3agUyQUcyPx6s,https://suiscan.xyz/testnet/tx/FeK1GzCvdnWyGzGkk2MmcyxjrEJBcGG3agUyQUcyPx6s,1000000,107874400,107802819,1071581,0.001071581,success
