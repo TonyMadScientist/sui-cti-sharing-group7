@@ -170,9 +170,8 @@ module cti_package::cti_package {
             producer
         );
 
-        update_ranking(
+        update_rankings_for_producer(
             &mut collection.rankings,
-            cti_index,
             producer,
             get_reputation(&collection.producers, producer)
         );
@@ -247,9 +246,8 @@ module cti_package::cti_package {
             producer
         );
 
-        update_ranking(
+        update_rankings_for_producer(
             &mut collection.rankings,
-            cti_index,
             producer,
             get_reputation(&collection.producers, producer)
         );
@@ -324,9 +322,8 @@ module cti_package::cti_package {
             producer
         );
 
-        update_ranking(
+        update_rankings_for_producer(
             &mut collection.rankings,
-            cti_index,
             producer,
             get_reputation(&collection.producers, producer)
         );
@@ -401,9 +398,8 @@ module cti_package::cti_package {
         producer
     );
 
-    update_ranking(
+    update_rankings_for_producer(
         &mut collection.rankings,
-        cti_index,
         producer,
         get_reputation(
             &collection.producers,
@@ -480,9 +476,8 @@ module cti_package::cti_package {
             producer
         );
 
-        update_ranking(
+        update_rankings_for_producer(
             &mut collection.rankings,
-            cti_index,
             producer,
             get_reputation(&collection.producers, producer)
         );
@@ -556,9 +551,8 @@ module cti_package::cti_package {
             producer
         );
 
-        update_ranking(
+        update_rankings_for_producer(
             &mut collection.rankings,
-            cti_index,
             producer,
             get_reputation(&collection.producers, producer)
         );
@@ -594,6 +588,26 @@ module cti_package::cti_package {
             &collection.rankings,
             best_index
         ).cti_index
+    }
+
+    /// Returns CTI indexes in descending producer-reputation order.
+    /// Ties are resolved by the lower CTI index so the result is deterministic.
+    public fun ranked_cti_indices(
+        collection: &CTICollection
+    ): vector<u64> {
+        let mut result = vector[];
+        let mut index = 0;
+        let length = vector::length(&collection.rankings);
+
+        while (index < length) {
+            vector::push_back(
+                &mut result,
+                vector::borrow(&collection.rankings, index).cti_index
+            );
+            index = index + 1;
+        };
+
+        result
     }
 
     fun new_record(
@@ -743,11 +757,15 @@ module cti_package::cti_package {
                 reputation: 0,
             }
         );
+
+        sort_rankings(rankings);
     }
 
-    fun update_ranking(
+    /// Updates every CTI owned by the producer, then sorts all rankings.
+    /// This is necessary because reputation belongs to the producer, not to
+    /// only the CTI record that was accessed in the current transaction.
+    fun update_rankings_for_producer(
         rankings: &mut vector<Ranking>,
-        cti_index: u64,
         producer: address,
         reputation: u64
     ) {
@@ -758,13 +776,49 @@ module cti_package::cti_package {
             let ranking =
                 vector::borrow_mut(rankings, index);
 
-            if (ranking.cti_index == cti_index &&
-                ranking.producer == producer) {
+            if (ranking.producer == producer) {
                 ranking.reputation = reputation;
-                return
             };
 
             index = index + 1;
+        };
+
+        sort_rankings(rankings);
+    }
+
+    /// Selection sort in descending reputation order.
+    /// Lower CTI indexes break ties deterministically.
+    fun sort_rankings(rankings: &mut vector<Ranking>) {
+        let length = vector::length(rankings);
+        let mut position = 0;
+
+        while (position < length) {
+            let mut best = position;
+            let mut candidate = position + 1;
+
+            while (candidate < length) {
+                let candidate_ranking =
+                    vector::borrow(rankings, candidate);
+                let best_ranking =
+                    vector::borrow(rankings, best);
+
+                let candidate_is_better =
+                    candidate_ranking.reputation > best_ranking.reputation ||
+                    (candidate_ranking.reputation == best_ranking.reputation &&
+                     candidate_ranking.cti_index < best_ranking.cti_index);
+
+                if (candidate_is_better) {
+                    best = candidate;
+                };
+
+                candidate = candidate + 1;
+            };
+
+            if (best != position) {
+                vector::swap(rankings, position, best);
+            };
+
+            position = position + 1;
         };
     }
 
